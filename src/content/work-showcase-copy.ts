@@ -49,16 +49,6 @@ interface WorkShowcaseCopy {
     techNote: string;
     link: string;
   };
-  tumtumpa: {
-    details: DetailCopy[];
-    techNote: string;
-    link: string;
-  };
-  behire: {
-    details: DetailCopy[];
-    techNote: string;
-    link: string;
-  };
 }
 
 const commonTechNote =
@@ -199,50 +189,6 @@ export const workShowcaseCopy = {
         'Next.js, React, Tailwind CSS, Docker e Amazon S3. ChatGPT apoia o desenvolvimento orientado por especificações.',
       link: 'Visitar o site',
     },
-    tumtumpa: {
-      details: [
-        {
-          heading: 'O desafio',
-          description:
-            'Manter cifras, ordem do show e músicos alinhados durante o ensaio e a apresentação.',
-        },
-        {
-          heading: 'Como funciona',
-          description:
-            'Organiza repertórios e setlists compartilhadas, transpõe cifras e sincroniza a letra no modo palco. O mural também aproxima bandas e músicos por cidade, instrumento e objetivo.',
-        },
-        {
-          heading: 'Em evolução',
-          description:
-            'Os classificados de instrumentos e equipamentos ainda estão em desenvolvimento.',
-        },
-      ],
-      techNote:
-        'Next.js, React, Tailwind CSS, Docker e Amazon S3. ChatGPT apoia o desenvolvimento orientado por especificações.',
-      link: 'Explore TumTumPá',
-    },
-    behire: {
-      details: [
-        {
-          heading: 'O desafio',
-          description:
-            'Transformar a identidade de uma marca em conteúdo consistente sem perder contexto, tom de voz ou controle editorial.',
-        },
-        {
-          heading: 'Como funciona',
-          description:
-            'Um perfil de marca orienta a estratégia e o calendário. A IA ajuda a produzir textos, carrosséis e imagens; pessoas revisam, aprovam e agendam as publicações.',
-        },
-        {
-          heading: 'Controle editorial',
-          description:
-            'O fluxo registra revisões e aprovações, mantendo o histórico das decisões da equipe.',
-        },
-      ],
-      techNote:
-        'Next.js, React, Tailwind CSS, Docker e Amazon S3. ChatGPT apoia o desenvolvimento orientado por especificações.',
-      link: 'Discover BeHire',
-    },
   },
   en: {
     eyebrow: '01 / Selected work',
@@ -374,48 +320,6 @@ export const workShowcaseCopy = {
       ],
       techNote: `Next.js, ${commonTechNote}`,
       link: 'Visit the website',
-    },
-    tumtumpa: {
-      details: [
-        {
-          heading: 'The challenge',
-          description:
-            'Keep chord sheets, set order and musicians in sync during rehearsals and performances.',
-        },
-        {
-          heading: 'How it works',
-          description:
-            'It organises shared repertoires and setlists, transposes chords and synchronises lyrics in stage mode. A community board also connects bands and musicians by city, instrument and goals.',
-        },
-        {
-          heading: 'In progress',
-          description:
-            'Classified listings for instruments and equipment are still in development.',
-        },
-      ],
-      techNote: `Next.js, ${commonTechNote}`,
-      link: 'Explore TumTumPá',
-    },
-    behire: {
-      details: [
-        {
-          heading: 'The challenge',
-          description:
-            'Turn a brand’s identity into consistent content without losing context, tone of voice or editorial control.',
-        },
-        {
-          heading: 'How it works',
-          description:
-            'A brand profile guides strategy and the content calendar. AI helps create copy, carousels and images; people review, approve and schedule each post.',
-        },
-        {
-          heading: 'Editorial control',
-          description:
-            'The workflow records revisions and approvals, keeping a history of the team’s decisions.',
-        },
-      ],
-      techNote: `Next.js, ${commonTechNote}`,
-      link: 'Discover BeHire',
     },
   },
 } satisfies LocalizedContent<WorkShowcaseCopy>;

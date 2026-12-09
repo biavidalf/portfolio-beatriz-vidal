@@ -27,8 +27,8 @@ export interface HomeCopy {
     titleEmphasisSecond: string;
     description: string;
     affiliationsLabel: string;
-    behireDescription: string;
-    behireLink: string;
+    mascotDescription: string;
+    mascotLink: string;
     moldsoftDescription: string;
     moldsoftLink: string;
     personal: string;
@@ -117,8 +117,8 @@ export const homeCopy: LocalizedContent<HomeCopy> = {
       description:
         'Entre código, produtos e conversas, gosto de entender o que as pessoas precisam e encontrar caminhos para fazer acontecer. Sou afetuosa nas relações e objetiva na hora de resolver um problema.',
       affiliationsLabel: 'Atuação profissional',
-      behireDescription: 'Cofundadora · desenvolvimento de produtos digitais',
-      behireLink: 'Conhecer a Neural',
+      mascotDescription: 'Fundadora e desenvolvedora · produto próprio',
+      mascotLink: 'Conhecer o Lil Mascot',
       moldsoftDescription: 'Coordenadora da vertente de inovação',
       moldsoftLink: 'Visitar a Moldsoft',
       personal:
@@ -216,8 +216,8 @@ export const homeCopy: LocalizedContent<HomeCopy> = {
       description:
         'Between code, products and conversations, I enjoy understanding what people need and finding ways to make things happen. I value warm relationships and take a practical approach to solving problems.',
       affiliationsLabel: 'Professional roles',
-      behireDescription: 'Co-founder · digital product development',
-      behireLink: 'Discover BeHire',
+      mascotDescription: 'Founder and developer · my own product',
+      mascotLink: 'Discover Lil Mascot',
       moldsoftDescription: 'Innovation team coordinator',
       moldsoftLink: 'Visit Moldsoft',
       personal:

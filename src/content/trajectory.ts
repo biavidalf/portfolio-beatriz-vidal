@@ -260,7 +260,7 @@ export const trajectoryContent = {
       heroTitleFirst: 'A career shaped',
       heroTitleSecond: 'by ideas in motion.',
       heroDescription:
-        'I started out studying IT, moved through support and software development, and now coordinate innovation initiatives. I also co-found ventures, build products and create content to share what I learn. I enjoy bringing people together, understanding problems and taking good ideas through to delivery.',
+        'I started out studying IT, moved through support and software development, and now coordinate innovation initiatives. I also run my own product and create content to share what I learn. I enjoy bringing people together, understanding problems and taking good ideas through to delivery.',
       heroAction: 'Explore my experience',
       city: 'Fortaleza, Ceará',
       experienceEyebrow: '01 / Experience',
