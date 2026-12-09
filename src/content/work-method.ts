@@ -5,7 +5,7 @@ interface MethodStep {
   description: string;
 }
 
-interface WorkMethodCopy {
+export interface WorkMethodCopy {
   eyebrow: string;
   titleFirst: string;
   titleSecond: string;

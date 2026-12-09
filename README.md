@@ -21,6 +21,19 @@ npm run preview
 
 Use `npm run format` para formatar os arquivos e `npm run format:check` para conferir a formatação.
 
+## Perfis: gestão e dev
+
+O mesmo código publica dois portfólios. A variável `PORTFOLIO_PROFILE` escolhe qual:
+
+| Valor             | Foco do site                                        |
+| ----------------- | --------------------------------------------------- |
+| `gestao` (padrão) | Coordenação, inovação e produto                     |
+| `dev`             | Front-end de produto, com a gestão como diferencial |
+
+- **Local:** copie `.env.example` para `.env`, mude o valor e reinicie `npm run dev`.
+- **Vercel:** crie a variável em Settings > Environment Variables e faça um novo deploy. O site é estático, então a troca só vale depois do build. Um valor inválido interrompe o build.
+- **Textos:** `src/content/*.ts` tem a versão de gestão, que também é a base. `src/content/dev/` sobrescreve só o que muda no perfil dev, e `src/content/index.ts` escolhe entre os dois. Os componentes importam esses textos de `content`, não dos arquivos de um perfil.
+
 ## Estrutura
 
 - `src/pages/` define as rotas e a ordem das seções de cada página.
@@ -35,7 +48,7 @@ Use `npm run format` para formatar os arquivos e `npm run format:check` para con
 
 O Tailwind 4 entra pelo plugin oficial `@tailwindcss/vite`, registrado em `astro.config.mjs`. Composições editoriais e animações específicas continuam em CSS próprio para manter essas regras legíveis. O site não usa um framework de interface adicional.
 
-O Astro gera `/` e `/trajetoria.html` para manter os endereços públicos existentes. As versões em inglês ficam em `/en` e `/en/trajectory.html`; o `vercel.json` redireciona `/en/` para a rota canônica sem barra final. `BaseLayout.astro` mantém os canônicos e as referências `hreflang` alinhados às rotas, e o sitemap lista as quatro páginas com alternâncias de idioma.
+O Astro gera `/` e `/trajetoria.html` para manter os endereços públicos existentes. As versões em inglês ficam em `/en` e `/en/trajectory.html`; o `vercel.json` entrega o arquivo `en.html` em `/en` e redireciona `/en/` para essa rota. `BaseLayout.astro` mantém os canônicos e as referências `hreflang` alinhados às rotas, e o sitemap lista as quatro páginas com alternâncias de idioma.
 
 ## Cartão de contato
 

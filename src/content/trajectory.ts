@@ -36,7 +36,7 @@ export interface CapabilityEntry {
   languages?: { label: string; value: string };
 }
 
-interface TrajectoryContent {
+export interface TrajectoryContent {
   copy: {
     heroEyebrow: string;
     heroTitleFirst: string;

@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import type { Locale } from '../i18n/types';
+import { pageMeta } from '../content';
 import HeroSection from '../components/home/HeroSection.astro';
 import AboutSection from '../components/home/AboutSection.astro';
 import EventGallery from '../components/home/EventGallery.astro';
@@ -10,6 +11,7 @@ import WorkShowcase from '../components/WorkShowcase.astro';
 import WorkMethod from '../components/WorkMethod.astro';
 
 const locale: Locale = 'pt-BR';
+const meta = pageMeta[locale];
 
 const structuredData = {
   '@context': 'https://schema.org',
@@ -26,7 +28,7 @@ const structuredData = {
       '@id': 'https://portfolio-beatriz-vidal.vercel.app/#beatriz',
       name: 'Beatriz Vidal',
       url: 'https://portfolio-beatriz-vidal.vercel.app/',
-      jobTitle: 'Desenvolvedora e coordenadora de inovação',
+      jobTitle: meta.jobTitle,
       sameAs: [
         'https://www.instagram.com/biavidalf/',
         'https://www.linkedin.com/in/beatriz-vidal-bf4/',
@@ -41,12 +43,7 @@ const structuredData = {
 <BaseLayout
   locale={locale}
   page="home"
-  title="Beatriz Vidal | Produtos digitais e inovação"
-  description="Sou Beatriz Vidal. Desenvolvo aplicações, coordeno iniciativas de inovação e transformo desafios reais em produtos digitais. Conheça meu trabalho e vamos conversar."
-  socialTitle="Beatriz Vidal | Produtos digitais e inovação"
-  socialDescription="Te ajudo a transformar desafios reais em produtos digitais. Conheça meu trabalho em desenvolvimento e inovação e vamos conversar."
-  socialImage="/assets/share-home.png"
-  socialImageAlt="Beatriz Vidal. Te ajudo a transformar desafios reais em produtos digitais."
+  {...meta.home}
   themeColor="#F0ECE3"
   structuredData={structuredData}
 >

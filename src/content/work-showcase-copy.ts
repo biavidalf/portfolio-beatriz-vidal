@@ -5,7 +5,7 @@ interface DetailCopy {
   description: string;
 }
 
-interface WorkShowcaseCopy {
+export interface WorkShowcaseCopy {
   eyebrow: string;
   headingFirst: string;
   headingEmphasis: string;

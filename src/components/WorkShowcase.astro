@@ -3,7 +3,7 @@ import '../styles/work-showcase.css';
 import ProjectAccordion from './ProjectAccordion.astro';
 import { getLocalizedContent, defaultLocale, type Locale } from '../i18n/types';
 import { projectContent } from '../content/projects';
-import { workShowcaseCopy } from '../content/work-showcase-copy';
+import { workShowcaseCopy, workTabs } from '../content';
 
 interface Props {
   locale?: Locale;
@@ -11,6 +11,8 @@ interface Props {
 const { locale = defaultLocale } = Astro.props;
 const projects = getLocalizedContent(projectContent, locale);
 const copy = getLocalizedContent(workShowcaseCopy, locale);
+const tabLabels = { cases: copy.casesTab, produtos: copy.productsTab };
+const [openTab] = workTabs;
 ---
 
 <section
@@ -30,31 +32,29 @@ const copy = getLocalizedContent(workShowcaseCopy, locale);
 
   <div class="work-tabs-anchor" aria-hidden="true"></div>
   <div class="work-tabs" role="tablist" aria-label={copy.tabsLabel}>
-    <button
-      class="work-tab is-active"
-      id="tab-cases"
-      type="button"
-      role="tab"
-      aria-selected="true"
-      aria-controls="panel-cases"
-      tabindex="0"
-    >
-      <span>{copy.casesTab}</span>
-    </button>
-    <button
-      class="work-tab"
-      id="tab-produtos"
-      type="button"
-      role="tab"
-      aria-selected="false"
-      aria-controls="panel-produtos"
-      tabindex="-1"
-    >
-      <span>{copy.productsTab}</span>
-    </button>
+    {workTabs.map((tab) => (
+      <button
+        class:list={['work-tab', { 'is-active': tab === openTab }]}
+        id={`tab-${tab}`}
+        type="button"
+        role="tab"
+        aria-selected={tab === openTab ? 'true' : 'false'}
+        aria-controls={`panel-${tab}`}
+        tabindex={tab === openTab ? 0 : -1}
+      >
+        <span>{tabLabels[tab]}</span>
+      </button>
+    ))}
   </div>
 
-  <div class="work-panel" id="panel-cases" role="tabpanel" aria-labelledby="tab-cases" tabindex="0">
+  <div
+    class="work-panel"
+    id="panel-cases"
+    role="tabpanel"
+    aria-labelledby="tab-cases"
+    tabindex="0"
+    hidden={openTab !== 'cases'}
+  >
     <article class="featured-project refinery-project">
       <div class="refinery-stage">
         <video
@@ -148,7 +148,7 @@ const copy = getLocalizedContent(workShowcaseCopy, locale);
     role="tabpanel"
     aria-labelledby="tab-produtos"
     tabindex="0"
-    hidden
+    hidden={openTab !== 'produtos'}
   >
     <article class="featured-project">
       <div class="mascot-stage">
