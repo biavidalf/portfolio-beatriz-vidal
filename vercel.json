@@ -14,5 +14,11 @@
       "destination": "/en",
       "permanent": true
     }
+  ],
+  "rewrites": [
+    {
+      "source": "/en",
+      "destination": "/en.html"
+    }
   ]
 }
