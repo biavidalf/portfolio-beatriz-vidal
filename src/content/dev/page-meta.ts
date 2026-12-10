@@ -10,9 +10,9 @@ export const pageMetaDev: LocalizedContent<SiteMeta> = {
         'Sou Beatriz Vidal, desenvolvedora front-end com foco em produto. Trabalho com React, Next.js e TypeScript e também coordeno um time técnico. Conheça meu trabalho.',
       socialTitle: 'Beatriz Vidal | Desenvolvedora front-end de produto',
       socialDescription:
-        'Faço front-end ouvindo quem vai usar. React, Next.js e TypeScript, com experiência em gestão de time e contato com clientes.',
+        'Te ajudo a tirar ideia do papel e trazer pra vida real. React, Next.js e TypeScript, com experiência em gestão de time e contato com clientes.',
       socialImage: '/assets/share-home-dev.png',
-      socialImageAlt: 'Beatriz Vidal. Faço front-end ouvindo quem vai usar.',
+      socialImageAlt: 'Beatriz Vidal. Te ajudo a tirar ideia do papel e trazer pra vida real.',
     },
     trajectory: {
       ...base['pt-BR'].trajectory,
@@ -32,9 +32,9 @@ export const pageMetaDev: LocalizedContent<SiteMeta> = {
         'I’m Beatriz Vidal, a product-minded front-end developer. I work with React, Next.js and TypeScript, and I also coordinate a technical team. Explore my work.',
       socialTitle: 'Beatriz Vidal | Product-minded Front-end Developer',
       socialDescription:
-        'I build front ends by listening to the people who use them. React, Next.js and TypeScript, plus experience leading a team and working with clients.',
+        'I help you get ideas off paper and bring them to life. React, Next.js and TypeScript, plus experience leading a team and working with clients.',
       socialImage: '/assets/share-home-dev-en.png',
-      socialImageAlt: 'Beatriz Vidal. I build front ends by listening to the people who use them.',
+      socialImageAlt: 'Beatriz Vidal. I help you get ideas off paper and bring them to life.',
     },
     trajectory: {
       ...base.en.trajectory,
